@@ -93,12 +93,12 @@ a { color: inherit; }
 .hero h1 {
   margin: 0;
   font-size: clamp(2rem, 5.3vw, 5.7rem);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -.045em;
   line-height: .99;
   text-transform: uppercase;
 }
-.hero h1 strong { display: block; font-weight: 750; }
+.hero h1 strong { display: block; font-weight: inherit; }
 .hero p, .page-title p {
   color: var(--accent);
   font-size: .86rem;
@@ -204,7 +204,7 @@ p { max-width: 66ch; margin: .5rem 0 1rem; }
 
 @media (max-width: 450px) {
   .bar { row-gap: .3rem; }
-  .hero h1 { font-size: clamp(1.65rem, 8vw, 2.5rem); }
+  .hero h1 { font-size: clamp(1.35rem, 7vw, 2.5rem); }
   .hero img { object-position: 64% 18%; }
   .hero p { letter-spacing: .055em; }
   .two, .three { grid-template-columns: minmax(0, 1fr); }
