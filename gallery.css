@@ -1,0 +1,253 @@
+.restaurant-campaigns {
+  padding-top: clamp(1.9rem, 5vw, 4rem);
+}
+.campaign-grid, .restaurant-cards {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.restaurant-card {
+  overflow: hidden;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid #577094;
+  border-radius: .8rem;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.restaurant-card:hover, .restaurant-card[aria-expanded="true"] { border-color: var(--accent); }
+.restaurant-card img {
+  width: 100%;
+  height: clamp(9rem, 20vw, 14rem);
+  object-fit: contain;
+  background: var(--navy);
+}
+.restaurant-card-caption {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .15rem .35rem;
+  padding: .7rem .8rem;
+  align-items: baseline;
+}
+.restaurant-card-caption > span:not(.restaurant-card-arrow) {
+  color: var(--muted);
+  font-size: .8rem;
+}
+.restaurant-card-arrow { grid-column: 2; grid-row: 1; color: var(--accent); }
+.restaurant-album { scroll-margin-top: 1rem; margin-top: clamp(1.4rem, 4vw, 2.7rem); }
+.restaurant-album-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1rem;
+  padding-block: .9rem;
+  border-top: 1px solid var(--line);
+}
+.restaurant-album-heading h3 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.85rem); }
+.restaurant-close {
+  min-height: 44px;
+  padding: .4rem .75rem;
+  border: 1px solid #577094;
+  border-radius: .45rem;
+  color: var(--accent);
+  background: var(--surface);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+}
+.restaurant-close:hover { background: #244678; }
+.hotel-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hotel-card {
+  display: grid;
+  align-content: start;
+  border-color: var(--hotel-border);
+  border-top-color: var(--hotel-accent);
+  background: linear-gradient(135deg, var(--hotel-tint), var(--navy) 85%);
+}
+.hotel-card img {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: contain;
+}
+.hotel-card-clover {
+  --hotel-tint: #172f32;
+  --hotel-border: #425a54;
+  --hotel-accent: #c4cf9d;
+}
+.hotel-card-valentine {
+  --hotel-tint: #3c222f;
+  --hotel-border: #644653;
+  --hotel-accent: #e0b89d;
+}
+.hotel-card .restaurant-card-caption { padding: clamp(.85rem, 2vw, 1.4rem); gap: .25rem .8rem; }
+.hotel-card strong { font-size: clamp(1.25rem, 3.2vw, 2.15rem); line-height: 1.1; }
+.hotel-card .restaurant-card-arrow { color: var(--hotel-accent); font-size: 1.35rem; }
+.hotel-projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hotel-projects .restaurant-card { display: block; text-decoration: none; }
+.hotel-projects .restaurant-card img { height: clamp(9rem, 23vw, 16rem); }
+.campaign-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  background: var(--surface);
+}
+.campaign-card img {
+  width: 100%;
+  height: clamp(10rem, 23vw, 17rem);
+  object-fit: contain;
+  background: #101a32;
+}
+.campaign-card figcaption {
+  padding: .65rem clamp(.55rem, 1.5vw, .95rem);
+  font-size: clamp(.82rem, 1.7vw, 1rem);
+  font-weight: 650;
+}
+.campaign-card:hover, .campaign-card:focus-within { border-color: var(--accent); }
+
+@media (max-width: 1000px) {
+  .campaign-grid, .restaurant-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 580px) {
+  .campaign-grid, .restaurant-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .campaign-card img, .restaurant-card img { height: clamp(8rem, 46vw, 15rem); }
+  .hotel-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 450px) {
+  .hotel-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
+.project-image-button {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+.project-image-button:focus-visible { outline-offset: -4px; }
+
+html:has(.project-viewer[open]) { overflow: hidden; }
+.project-viewer {
+  position: fixed;
+  width: min(calc(100% - 1.25rem), 86rem);
+  max-width: none;
+  max-height: calc(100dvh - 1.25rem);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+  color: var(--ink);
+  background: var(--surface);
+}
+.project-viewer::backdrop {
+  background: #080f22c9;
+  backdrop-filter: blur(6px);
+}
+.project-viewer-close {
+  position: absolute;
+  top: .65rem;
+  right: .65rem;
+  z-index: 1;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid #587298;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--navy);
+  font: 1.75rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+.project-viewer-close:hover { background: #244678; }
+.project-viewer-close:focus-visible { outline-offset: 2px; }
+.project-viewer-media {
+  position: relative;
+  isolation: isolate;
+  height: min(76vh, 58rem);
+  height: min(76dvh, 58rem);
+  overflow: hidden;
+  background: var(--background);
+}
+.project-viewer-image-fill {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(26px) brightness(.48);
+  transform: scale(1.08);
+}
+.project-viewer-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.project-viewer-caption {
+  margin: 0 auto;
+  padding: .8rem 1rem;
+  color: var(--muted);
+  text-align: center;
+}
+.project-viewer-footer.has-navigation {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 3fr) 1fr;
+  align-items: center;
+  gap: .45rem;
+  padding: .55rem .75rem;
+  border-top: 1px solid var(--line);
+}
+.project-viewer-footer.has-navigation .project-viewer-caption {
+  padding: .15rem .35rem;
+  color: var(--ink);
+  font-weight: 650;
+}
+.project-viewer-page {
+  justify-self: start;
+  min-width: 5.5rem;
+  min-height: 44px;
+  padding: .35rem .8rem;
+  border: 1px solid #587298;
+  border-radius: .55rem;
+  color: var(--ink);
+  background: var(--navy);
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+.project-viewer-page:last-child { justify-self: end; }
+.project-viewer-page:not([aria-disabled="true"]) { cursor: pointer; }
+.project-viewer-page:not([aria-disabled="true"]):hover { background: #244678; }
+.project-viewer-page[aria-disabled="true"] { opacity: .5; }
+@media (max-width: 500px) {
+  .project-viewer:has(.has-navigation) .project-viewer-media {
+    height: min(66dvh, 29rem);
+  }
+  .project-viewer-footer.has-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .project-viewer-footer.has-navigation .project-viewer-caption {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .project-viewer-page {
+    width: 100%;
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .project-viewer[open] { animation: project-viewer-in 180ms ease-out both; }
+}
+@keyframes project-viewer-in {
+  from { opacity: 0; transform: translateY(.4rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
