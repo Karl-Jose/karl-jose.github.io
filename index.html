@@ -6,6 +6,9 @@
   <meta name="theme-color" content="#10151d">
   <title>Karl Jose</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="restaurant-albums.js" defer></script>
+  <script src="project-viewer.js" defer></script>
 </head>
 <body>
   <header class="bar"><a class="nameplate" href="index.html">Karl Jose</a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a>
@@ -18,11 +21,464 @@
       <p>GRAPHIC &amp; ARCHITECTURAL DESIGN</p><a class="action" href="portfolio.html">See works</a></div>
   </section>
 <section class="section " aria-labelledby="about"><div class="bio"><img src="MAHBpajqOdY.png" alt="Karl Jose" width="1024" height="1024" loading="lazy" decoding="async"><div><h2 id="about">Get to Know Me</h2><p>I am a passionate and creative individual with a strong interest in Visual Graphic Design and Architecture. I enjoy turning ideas into meaningful and visually appealing designs while continuously improving my skills. I am dedicated, detail-oriented, and always eager to learn new techniques that help me grow both personally and professionally. My goal is to create innovative works that inspire others and make a positive impact in the design world.</p></div></div></section>
-<section class="section gallery" aria-label="Gallery"><div class="grid samples"><img src="MAHBqezBlMQ.jpg" alt="Selected design work" width="800" height="567" loading="lazy" decoding="async">
-<img src="MAHBqdjqYbI.jpg" alt="Selected design work" width="679" height="800" loading="lazy" decoding="async">
-<img src="MAHCF8m-nXc.jpg" alt="Selected design work" width="640" height="800" loading="lazy" decoding="async">
-<img src="MAHCF7uOAjA.jpg" alt="Selected design work" width="640" height="800" loading="lazy" decoding="async">
-<img src="MAHCF_9EBmM.jpg" alt="Selected design work" width="640" height="800" loading="lazy" decoding="async"></div></section>
+<section class="section gallery restaurant-campaigns" id="gallery" aria-labelledby="campaign-title">
+  <h2 id="campaign-title">Restaurant Campaigns</h2>
+  <div data-restaurant-albums>
+    <!-- Campaign artwork start -->
+    <div class="grid restaurant-cards">
+      <button type="button" class="restaurant-card" id="legend-posters" aria-expanded="false" aria-controls="album-legend">
+        <img src="622e146bbd07bbfee1b6eeef.webp" alt="" width="448" height="560" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Legend</strong><span>33 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+      </button>
+      <button type="button" class="restaurant-card" aria-expanded="false" aria-controls="album-cactus-jack">
+        <img src="1a89f71bef445b3564aafae1.webp" alt="" width="448" height="560" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Cactus Jack</strong><span>16 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+      </button>
+      <button type="button" class="restaurant-card" aria-expanded="false" aria-controls="album-fortune-hong-kong">
+        <img src="d7b34f120a5be44c5d24af0e.webp" alt="" width="448" height="560" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Fortune Hong Kong</strong><span>11 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+      </button>
+      <button type="button" class="restaurant-card" aria-expanded="false" aria-controls="album-fortune-tea-house">
+        <img src="456b6bbf4fbd1cf6978bc632.webp" alt="" width="448" height="560" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Fortune Tea House</strong><span>16 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+      </button>
+      <button type="button" class="restaurant-card" aria-expanded="false" aria-controls="album-namari">
+        <img src="e3e557ee459dd2272ad56db4.webp" alt="" width="448" height="560" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Namari</strong><span>8 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+      </button>
+    </div>
+    <section class="restaurant-album" id="album-legend" aria-labelledby="title-legend" hidden>
+      <header class="restaurant-album-heading">
+        <h3 id="title-legend" tabindex="-1">Legend</h3>
+        <button type="button" class="restaurant-close" data-close-album>Back to restaurants</button>
+      </header>
+      <div class="grid campaign-grid" data-viewer-gallery="Legend">
+        <figure class="campaign-card">
+          <img src="622e146bbd07bbfee1b6eeef.webp" alt="The Golden Gallop — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>The Golden Gallop</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="ffa3dbbb18e8579c5db8dd01.webp" alt="Free Tikoy — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Free Tikoy</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="72e73ccc0aa8494014b71863.webp" alt="10.10 — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>10.10</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="f47187ce40e50fc6ebaec263.webp" alt="20 Dimsum — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>20 Dimsum</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="57cb19d824716c053c2360f2.webp" alt="A4 20 Dimsum — Legend" width="397" height="560" loading="lazy" decoding="async">
+          <figcaption>A4 20 Dimsum</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="a8ccb35a21a342f543126443.webp" alt="Dimsum Day — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Day</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d5b52064a71aafc2a384b156.webp" alt="Dimsum Feast — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Feast</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="0d5a4ef6eb4abdfd6c82910b.webp" alt="Dimsum Feast 1 — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Feast 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="0551d776e175851fa8c0ea9f.webp" alt="Dimsum Feast Facebook — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Dimsum Feast Facebook</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="8791ae4e5e58d26c3788c898.webp" alt="Dimsum Platter — Legend" width="397" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Platter</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="e9882d72d4f5d2a2ce266a58.webp" alt="Everyday — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Everyday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="64e552a7cc475d5cdd599e87.webp" alt="Grab1 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Grab1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="4242c086cd579990637f9870.webp" alt="Holiday — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Holiday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="a5a919a6ae38ace4e66b0325.webp" alt="Holiday Facebook — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Holiday Facebook</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="5010b0e61a1fc2f6d4d0430b.webp" alt="Live Seafoods — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Live Seafoods</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="828a579e64daffce56b4e5bb.webp" alt="Mothersday1 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Mothersday1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="beee12fe654d16880a810174.webp" alt="Party Bundles — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Party Bundles</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="749365eade8cd657ef0168dc.webp" alt="Payday — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Payday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="11b95bf153eb1bcefd9c0295.webp" alt="Peanuts — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Peanuts</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="12334aa1d75afddb4a76e214.webp" alt="Poster 1 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="981e12c389eb8467c9c5102a.webp" alt="Poster 2 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 2</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="40d613c85effebdea36c786d.webp" alt="Poster 3 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="8809ec6b6809cc73a83ece3b.webp" alt="Poster 5 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 5</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="9d891286ba0052973767706b.webp" alt="Poster 6 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 6</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="c7d69e9135cd7285f283e13b.webp" alt="Poster 7 — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 7</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="5124dda50f3c77245250a76d.webp" alt="Poster 9 — Legend" width="535" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 9</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="565118a2fb2d40e3fa551f04.webp" alt="Poster B — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster B</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="cda375fda332adf22e0ad0ea.webp" alt="Poster C — Legend" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster C</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="909c53383e04253622d109c1.webp" alt="Poster H — Legend" width="315" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster H</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="632cd06c6a63736a728cb665.webp" alt="Poster L — Legend" width="397" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster L</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d0d54c512c73e524846065e1.webp" alt="Poster M — Legend" width="560" height="397" loading="lazy" decoding="async">
+          <figcaption>Poster M</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="58d53b68f37e33416a0f8415.webp" alt="Set Menu1 — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Set Menu1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="6d4e54da380e412823833076.webp" alt="Tikoy — Legend" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Tikoy</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="restaurant-album" id="album-cactus-jack" aria-labelledby="title-cactus-jack" hidden>
+      <header class="restaurant-album-heading">
+        <h3 id="title-cactus-jack" tabindex="-1">Cactus Jack</h3>
+        <button type="button" class="restaurant-close" data-close-album>Back to restaurants</button>
+      </header>
+      <div class="grid campaign-grid" data-viewer-gallery="Cactus Jack">
+        <figure class="campaign-card">
+          <img src="1a89f71bef445b3564aafae1.webp" alt="Buy 1 Get 1 — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Buy 1 Get 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="1f2c5d42fbe2d0abd38f6b44.webp" alt="1 Bucket Free 3 — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>1 Bucket Free 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="51deaf158429cc471d31464a.webp" alt="A4 &amp; A3 — Cactus Jack" width="397" height="560" loading="lazy" decoding="async">
+          <figcaption>A4 &amp; A3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="544e080364a11c92e3ac03cb.webp" alt="Classic Everyday — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Classic Everyday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="18f2b7dfd4d0b275a5d54832.webp" alt="Classic Everyday Led Wall — Cactus Jack" width="560" height="315" loading="lazy" decoding="async">
+          <figcaption>Classic Everyday Led Wall</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="34452af9643c0674156355b6.webp" alt="FAMILY OVERLOAD Recovered — Cactus Jack" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>FAMILY OVERLOAD Recovered</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="8427488328e5ce2c40cb2d11.webp" alt="Filipino Favorites — Cactus Jack" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Filipino Favorites</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d0c2ba78973e82c3c05c98f2.webp" alt="Payday — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Payday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="74ab4ac96774ed89384aeeba.webp" alt="Poolside Evening — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poolside Evening</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="1468c9d029da1e7d8a208492.webp" alt="Poster 1 — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="5c0e0fd732508316da633a94.webp" alt="Poster 15 — Cactus Jack" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 15</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="ef4b9d930439b88ed702c59b.webp" alt="Poster 3 — Cactus Jack" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="873cbcd2eaf533f96faebcd9.webp" alt="Poster TV — Cactus Jack" width="560" height="315" loading="lazy" decoding="async">
+          <figcaption>Poster TV</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="7070b598c5900d44d165a0ab.webp" alt="Thanksgiving — Cactus Jack" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Thanksgiving</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="81fd7534c6253950ed959a16.webp" alt="Thanksgiving Tv Horizontal — Cactus Jack" width="560" height="315" loading="lazy" decoding="async">
+          <figcaption>Thanksgiving Tv Horizontal</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d18b627450338316730641e4.webp" alt="Wings — Cactus Jack" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Wings</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="restaurant-album" id="album-fortune-hong-kong" aria-labelledby="title-fortune-hong-kong" hidden>
+      <header class="restaurant-album-heading">
+        <h3 id="title-fortune-hong-kong" tabindex="-1">Fortune Hong Kong</h3>
+        <button type="button" class="restaurant-close" data-close-album>Back to restaurants</button>
+      </header>
+      <div class="grid campaign-grid" data-viewer-gallery="Fortune Hong Kong">
+        <figure class="campaign-card">
+          <img src="c854411fca0104ecaae77207.webp" alt="Chef S Reco Posting — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Chef S Reco Posting</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="a4e2a5fe02893f8745660963.webp" alt="Cny — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Cny</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d7b34f120a5be44c5d24af0e.webp" alt="Dimsum Day — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Day</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="0e8d215462c2938de8af7578.webp" alt="Fhk — Fortune Hong Kong" width="560" height="373" loading="lazy" decoding="async">
+          <figcaption>Fhk</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="41e0ec79623e8b3bcd7a4c29.webp" alt="Fortune Combination — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Fortune Combination</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="e2e7c9d369564a32b239eac1.webp" alt="Holiday Special — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Holiday Special</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="e719481463ef428523396c57.webp" alt="Mothersday1 — Fortune Hong Kong" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Mothersday1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="38e0611ccced88a260e188c8.webp" alt="Payout — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Payout</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="0077754976becc7309a9fde4.webp" alt="Poster 12 — Fortune Hong Kong" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster 12</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="ca1423f370c2856e6fc7a5f0.webp" alt="Poster A — Fortune Hong Kong" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster A</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="ee5c6655779005132b52a5ae.webp" alt="Poster C — Fortune Hong Kong" width="560" height="373" loading="lazy" decoding="async">
+          <figcaption>Poster C</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="restaurant-album" id="album-fortune-tea-house" aria-labelledby="title-fortune-tea-house" hidden>
+      <header class="restaurant-album-heading">
+        <h3 id="title-fortune-tea-house" tabindex="-1">Fortune Tea House</h3>
+        <button type="button" class="restaurant-close" data-close-album>Back to restaurants</button>
+      </header>
+      <div class="grid campaign-grid" data-viewer-gallery="Fortune Tea House">
+        <figure class="campaign-card">
+          <img src="92a249fa9a581a633de12663.webp" alt="Dimsum Deals — Fortune Tea House" width="476" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Deals</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="456b6bbf4fbd1cf6978bc632.webp" alt="Payday Dimsum — Fortune Tea House" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Payday Dimsum</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="181f5a0e53a0459b4777d42a.webp" alt="am131 — Fortune Tea House" width="560" height="373" loading="lazy" decoding="async">
+          <figcaption>am131</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="4ac2e73c74c4eda9625b53ea.webp" alt="Artboard 2 — Fortune Tea House" width="560" height="560" loading="lazy" decoding="async">
+          <figcaption>Artboard 2</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="6a5e72cbc4961034cdef62b5.webp" alt="Artboard 3 — Fortune Tea House" width="560" height="560" loading="lazy" decoding="async">
+          <figcaption>Artboard 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="7ba426472ff0e3ca6b0216d3.webp" alt="Dimsum Day — Fortune Tea House" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Dimsum Day</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="b2dbfcda72e54b3904cfe143.webp" alt="Healthy Fusion — Fortune Tea House" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Healthy Fusion</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="b0d957ed05b828e2d67a539e.webp" alt="Love &amp; Dine — Fortune Tea House" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Love &amp; Dine</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="2b5978445ae3feb27f0284bd.webp" alt="Party Tray — Fortune Tea House" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Party Tray</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="8700c6e7c54d15ac0428d6a6.webp" alt="Poster 1 — Fortune Tea House" width="224" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="3541907d9eb075fd8bae9b61.webp" alt="Poster 2 — Fortune Tea House" width="224" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 2</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="2e98183b8c18279200fe9a46.webp" alt="Poster 3 — Fortune Tea House" width="98" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="c396386a1b55aa3fa6b94acb.webp" alt="Poster 4 — Fortune Tea House" width="140" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 4</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="d39777b3e0d55bf047beb3bb.webp" alt="Poster A1 — Fortune Tea House" width="560" height="375" loading="lazy" decoding="async">
+          <figcaption>Poster A1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="0bd508a3f689b63376c6bd2b.webp" alt="Poster J — Fortune Tea House" width="560" height="448" loading="lazy" decoding="async">
+          <figcaption>Poster J</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="cf5eff8e2cd11e8fdfbe3c2f.webp" alt="Truck — Fortune Tea House" width="560" height="373" loading="lazy" decoding="async">
+          <figcaption>Truck</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="restaurant-album" id="album-namari" aria-labelledby="title-namari" hidden>
+      <header class="restaurant-album-heading">
+        <h3 id="title-namari" tabindex="-1">Namari</h3>
+        <button type="button" class="restaurant-close" data-close-album>Back to restaurants</button>
+      </header>
+      <div class="grid campaign-grid" data-viewer-gallery="Namari">
+        <figure class="campaign-card">
+          <img src="d621a0c708eecc24d775d05a.webp" alt="Buy 1 Get 1 — Namari" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Buy 1 Get 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="4b631cdff3ea549752b4442c.webp" alt="Christmas Bundle A4 — Namari" width="397" height="560" loading="lazy" decoding="async">
+          <figcaption>Christmas Bundle A4</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="646a4e1edd7bbf84dcb11b0f.webp" alt="Christmas Bundle Horizontal — Namari" width="560" height="315" loading="lazy" decoding="async">
+          <figcaption>Christmas Bundle Horizontal</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="41a861ba2d8e3b6b288d322a.webp" alt="Payday — Namari" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Payday</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="6697876e79b9d5eac6b55877.webp" alt="Poster 1 — Namari" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 1</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="be90da1d8366aa6a6794b4f6.webp" alt="Poster 3 — Namari" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Poster 3</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="e3e557ee459dd2272ad56db4.webp" alt="Washoku — Namari" width="448" height="560" loading="lazy" decoding="async">
+          <figcaption>Washoku</figcaption>
+        </figure>
+        <figure class="campaign-card">
+          <img src="33abb90321ab1dda34757e90.webp" alt="Washoku Led Wall — Namari" width="560" height="315" loading="lazy" decoding="async">
+          <figcaption>Washoku Led Wall</figcaption>
+        </figure>
+      </div>
+    </section>
+    <!-- Campaign artwork end -->
+  </div>
+</section>
+<section class="section" id="hotels" aria-labelledby="hotels-title" data-hotel-albums>
+  <h2 id="hotels-title">Hotel Design</h2>
+  <div class="grid hotel-cards">
+    <button type="button" class="restaurant-card hotel-card hotel-card-clover" aria-expanded="false" aria-controls="hotel-clover">
+      <img src="clover-presentation.webp" alt="" loading="lazy" decoding="async">
+      <span class="restaurant-card-caption"><strong>The Clover Hotel</strong><span>3 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+    </button>
+    <button type="button" class="restaurant-card hotel-card hotel-card-valentine" aria-expanded="false" aria-controls="hotel-valentine">
+      <img src="valentine-presentation.webp" alt="" loading="lazy" decoding="async">
+      <span class="restaurant-card-caption"><strong>Valentine Hotel</strong><span>3 designs</span><span class="restaurant-card-arrow" aria-hidden="true">↘</span></span>
+    </button>
+  </div>
+  <section class="restaurant-album" id="hotel-clover" aria-labelledby="hotel-clover-title" hidden>
+    <header class="restaurant-album-heading">
+      <h3 id="hotel-clover-title" tabindex="-1">The Clover Hotel</h3>
+      <button type="button" class="restaurant-close" data-close-album>Back to hotels</button>
+    </header>
+    <div class="grid hotel-projects">
+      <a class="restaurant-card" href="clover-brochure.pdf" target="_blank" rel="noopener">
+        <img src="clover-brochure.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Brochure</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="restaurant-card" href="clover-presentation.pdf" target="_blank" rel="noopener">
+        <img src="clover-presentation.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Presentation</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="restaurant-card" href="clover-fact-sheet.pdf" target="_blank" rel="noopener">
+        <img src="clover-fact-sheet.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Fact Sheet</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </section>
+  <section class="restaurant-album" id="hotel-valentine" aria-labelledby="hotel-valentine-title" hidden>
+    <header class="restaurant-album-heading">
+      <h3 id="hotel-valentine-title" tabindex="-1">Valentine Hotel</h3>
+      <button type="button" class="restaurant-close" data-close-album>Back to hotels</button>
+    </header>
+    <div class="grid hotel-projects">
+      <a class="restaurant-card" href="valentine-brochure.pdf" target="_blank" rel="noopener">
+        <img src="valentine-brochure.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Brochure</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="restaurant-card" href="valentine-presentation.pdf" target="_blank" rel="noopener">
+        <img src="valentine-presentation.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Presentation</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="restaurant-card" href="valentine-fact-sheet.pdf" target="_blank" rel="noopener">
+        <img src="valentine-fact-sheet.webp" alt="" loading="lazy" decoding="async">
+        <span class="restaurant-card-caption"><strong>Fact Sheet</strong><span>Open PDF</span><span class="restaurant-card-arrow" aria-hidden="true">↗</span></span>
+      </a>
+    </div>
+  </section>
+</section>
 <section class="quote"><img src="MAHCAQIPzjg.jpg" alt="" width="1600" height="900" loading="lazy" decoding="async"><p>Let me find your story and tell it in design instead of words</p></section>
 <section class="section " aria-labelledby="services"><h2 id="services">my services</h2><div class="grid three"><article class="card"><h3>Graphic Design</h3><p>Creating visually engaging designs for brands, businesses, and digital platforms.</p></article>
 <article class="card"><h3>Architectural Design</h3><p>Designing functional and aesthetic spaces through plans, layouts, and 3D concepts.</p></article>
@@ -33,6 +489,6 @@
 <section class="section " aria-labelledby="contact"><h2 id="contact">Get in Touch</h2><div class="contact-layout"><div><dl><div><dt>Address</dt><dd><a class="detail-link" href="https://www.google.com/maps/place/San+Jose+Malino,+Mexico,+Pampanga/@15.1320297,120.6654231,15z/data=!3m1!4b1!4m6!3m5!1s0x3396f0492ffe1979:0x62dec41726e6e969!8m2!3d15.125964!4d120.6746303!16s%2Fg%2F11gbf8wpnx?entry=ttu&amp;g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D">411, San Jose Malino Mexico, Pampanga</a></dd></div>
 <div><dt>Email Address</dt><dd><a class="detail-link" href="mailto:Kvjre.XVIII@Gmail.com">Kvjre.XVIII@Gmail.com</a></dd></div>
 <div><dt>Phone Number</dt><dd><a class="detail-link" href="tel:+639674923688">+63 967 492 3688</a></dd></div></dl></div><img src="MAHCAAenEe8.jpg" alt="" width="1600" height="1600" loading="lazy" decoding="async"></div></section></main>
-  
+
 </body>
 </html>
