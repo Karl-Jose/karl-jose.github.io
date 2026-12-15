@@ -9,14 +9,61 @@
   <link rel="stylesheet" href="gallery.css">
   <script src="restaurant-albums.js" defer></script>
   <script src="project-viewer.js" defer></script>
+  <style>
+    .portfolio-hero {
+      min-height: clamp(24rem, 45vw, 38rem);
+      overflow: hidden;
+    }
+    .portfolio-hero img {
+      inset: auto 0 0 auto;
+      width: min(66%, calc(clamp(24rem, 45vw, 38rem) * 1600 / 1135));
+      height: auto;
+      mask-image: linear-gradient(90deg, transparent, #000 30%);
+    }
+    .portfolio-hero::after {
+      background:
+        linear-gradient(90deg, var(--navy) 27%, #0b1533e8 39%, #0b15334d 64%, transparent 76%),
+        linear-gradient(0deg, #0b15335c, transparent 48%);
+    }
+    .portfolio-hero .hero-content {
+      width: min(100% - 2.3rem, 72rem);
+      margin-inline: auto;
+      padding: 0 0 clamp(2rem, 6vw, 5rem);
+    }
+    .portfolio-hero p { margin: 0 0 .75rem; }
+    @media (max-width: 760px) {
+      .portfolio-hero { min-height: 0; }
+      .portfolio-hero img {
+        position: static;
+        width: 100%;
+        height: auto;
+        mask-image: none;
+      }
+      .portfolio-hero::after {
+        background: linear-gradient(0deg, #0b1533ec, #0b153350 32%, transparent 63%);
+      }
+      .portfolio-hero .hero-content {
+        position: absolute;
+        inset: auto 0 0;
+        padding-block-end: 1.4rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="bar"><a class="nameplate" href="index.html">Karl Jose</a><nav aria-label="Main navigation"><a href="index.html">Home</a>
 <a href="portfolio.html" aria-current="page">Portfolio</a>
 <a href="contact.html">Get in Touch</a>
 <a href="karl-jose-resume.pdf">Resume (PDF)</a></nav></header>
-  <main><header class="page-title"><p>Karl Jose</p><h1>portfolio</h1></header>
-<section class="section " aria-labelledby="introduction"><div class="bio"><img src="MAHCA4VPjcc.jpg" alt="Karl Jose" width="1600" height="1135" loading="lazy" style="height: auto; max-height: none; object-fit: contain" decoding="async"><div><h2 id="introduction">introduction</h2><h3>Hello, I&#39;m Karl Vincent Jose R. Evangelista</h3><p>I am a creative designer with a passion for both graphic and architectural design, combining aesthetics and functionality to create meaningful work. My projects focus on delivering visually appealing designs with clear purpose and impact. This portfolio showcases my skills, design process, and growth, reflecting my belief that great design is not only seen, but experienced.</p></div></div></section>
+  <main>
+    <header class="hero portfolio-hero" aria-labelledby="portfolio-title">
+      <img src="MAHCA4VPjcc.jpg" alt="Karl Jose" width="1600" height="1135" fetchpriority="high">
+      <div class="hero-content">
+        <p>Karl Jose</p>
+        <h1 id="portfolio-title">Portfolio</h1>
+      </div>
+    </header>
+<section class="section" aria-labelledby="introduction"><h2 id="introduction">introduction</h2><h3>Hello, I&#39;m Karl Vincent Jose R. Evangelista</h3><p>I am a creative designer with a passion for both graphic and architectural design, combining aesthetics and functionality to create meaningful work. My projects focus on delivering visually appealing designs with clear purpose and impact. This portfolio showcases my skills, design process, and growth, reflecting my belief that great design is not only seen, but experienced.</p></section>
 <section class="section " aria-labelledby="education"><h2 id="education">my education</h2><p>With a foundation in drafting, architecture, and graphic design, I specialize in creating floor plans, exterior renders, and visual presentations using digital tools.</p><div class="grid two"><article class="card"><h3>DON HONORIO VENTURA STATE UNIVERSITY</h3><p>BSIT - Major in Graphics Designer<br>(4-Year Course)</p></article>
 <article class="card"><h3>TESDA</h3><p>Vocational Course in<br>Visual Graphics Design &amp; Technical Drafting<br>Certified in Visual Graphic Design and AutoCAD. Skilled in digital design, layout, and CAD drafting.</p></article></div></section>
 <section class="section " aria-labelledby="experience"><h2 id="experience">work experience</h2><p>With experience in surveying, architectural drafting, and graphic design, I create accurate plans, 3D renderings, and visual content using AutoCAD, SketchUp, and Adobe tools, ensuring quality and attention to detail in every project.</p><div class="grid three"><article class="card"><h3>ACCIONA DEA-LIM JOINT VENTURE</h3><p class="accent">Assistant Surveyor | August 2020 – February 2022</p><p>Assisted in railway surveys, focusing on leveling precast concrete and collecting accurate site measurements.</p></article>
