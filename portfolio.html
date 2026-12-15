@@ -11,42 +11,57 @@
   <script src="project-viewer.js" defer></script>
   <style>
     .portfolio-hero {
-      min-height: clamp(24rem, 45vw, 38rem);
+      --header-height: clamp(32rem, 46vw, 42rem);
+      min-height: var(--header-height);
+      align-items: stretch;
       overflow: hidden;
     }
     .portfolio-hero img {
       inset: auto 0 0 auto;
-      width: min(66%, calc(clamp(24rem, 45vw, 38rem) * 1600 / 1135));
+      width: min(75%, calc(var(--header-height) * 1600 / 1135));
       height: auto;
-      mask-image: linear-gradient(90deg, transparent, #000 30%);
+      mask-image: linear-gradient(90deg, transparent, #000 31%);
     }
     .portfolio-hero::after {
-      background:
-        linear-gradient(90deg, var(--navy) 27%, #0b1533e8 39%, #0b15334d 64%, transparent 76%),
-        linear-gradient(0deg, #0b15335c, transparent 48%);
+      background: linear-gradient(90deg, var(--navy) 23%, #0b1533ec 38%, #0b153358 62%, transparent 78%),
+        linear-gradient(0deg, #0b153366, transparent 45%);
     }
     .portfolio-hero .hero-content {
+      display: grid;
+      align-content: space-between;
+      gap: 2.5rem;
       width: min(100% - 2.3rem, 72rem);
       margin-inline: auto;
-      padding: 0 0 clamp(2rem, 6vw, 5rem);
+      padding: clamp(2.2rem, 6vw, 5.25rem) 0 clamp(2.25rem, 5vw, 4.25rem);
     }
-    .portfolio-hero p { margin: 0 0 .75rem; }
+    .portfolio-hero h1 { font-size: clamp(3.6rem, 9vw, 8rem); }
+    .portfolio-intro { max-width: min(35rem, 55%); }
+    .portfolio-intro h2 { margin: 0 0 .7rem; font-size: clamp(1.65rem, 3vw, 2.5rem); }
+    .portfolio-intro p {
+      margin: 0;
+      color: var(--on-navy-muted);
+      font-size: clamp(.95rem, 1.3vw, 1.05rem);
+      font-weight: 400;
+      letter-spacing: normal;
+      line-height: 1.65;
+      text-transform: none;
+    }
     @media (max-width: 760px) {
       .portfolio-hero { min-height: 0; }
       .portfolio-hero img {
-        position: static;
+        inset: 0 0 auto;
         width: 100%;
-        height: auto;
-        mask-image: none;
+        mask-image: linear-gradient(#000 56%, transparent);
       }
       .portfolio-hero::after {
-        background: linear-gradient(0deg, #0b1533ec, #0b153350 32%, transparent 63%);
+        background: linear-gradient(180deg, #0b1533a1, transparent 30%);
       }
       .portfolio-hero .hero-content {
-        position: absolute;
-        inset: auto 0 0;
-        padding-block-end: 1.4rem;
+        gap: clamp(8rem, 36vw, 17rem);
+        padding: 1.45rem 0 2.25rem;
       }
+      .portfolio-hero h1 { font-size: clamp(2.1rem, 9.4vw, 4.5rem); }
+      .portfolio-intro { max-width: 35rem; }
     }
   </style>
 </head>
@@ -59,11 +74,14 @@
     <header class="hero portfolio-hero" aria-labelledby="portfolio-title">
       <img src="MAHCA4VPjcc.jpg" alt="Karl Jose" width="1600" height="1135" fetchpriority="high">
       <div class="hero-content">
-        <p>Karl Jose</p>
         <h1 id="portfolio-title">Portfolio</h1>
+        <section class="portfolio-intro" aria-labelledby="introduction">
+          <h2 id="introduction">Introduction</h2>
+          <h3>Hello, I&#39;m Karl Vincent Jose R. Evangelista</h3>
+          <p>I am a creative designer with a passion for both graphic and architectural design, combining aesthetics and functionality to create meaningful work. My projects focus on delivering visually appealing designs with clear purpose and impact. This portfolio showcases my skills, design process, and growth, reflecting my belief that great design is not only seen, but experienced.</p>
+        </section>
       </div>
     </header>
-<section class="section" aria-labelledby="introduction"><h2 id="introduction">introduction</h2><h3>Hello, I&#39;m Karl Vincent Jose R. Evangelista</h3><p>I am a creative designer with a passion for both graphic and architectural design, combining aesthetics and functionality to create meaningful work. My projects focus on delivering visually appealing designs with clear purpose and impact. This portfolio showcases my skills, design process, and growth, reflecting my belief that great design is not only seen, but experienced.</p></section>
 <section class="section " aria-labelledby="education"><h2 id="education">my education</h2><p>With a foundation in drafting, architecture, and graphic design, I specialize in creating floor plans, exterior renders, and visual presentations using digital tools.</p><div class="grid two"><article class="card"><h3>DON HONORIO VENTURA STATE UNIVERSITY</h3><p>BSIT - Major in Graphics Designer<br>(4-Year Course)</p></article>
 <article class="card"><h3>TESDA</h3><p>Vocational Course in<br>Visual Graphics Design &amp; Technical Drafting<br>Certified in Visual Graphic Design and AutoCAD. Skilled in digital design, layout, and CAD drafting.</p></article></div></section>
 <section class="section " aria-labelledby="experience"><h2 id="experience">work experience</h2><p>With experience in surveying, architectural drafting, and graphic design, I create accurate plans, 3D renderings, and visual content using AutoCAD, SketchUp, and Adobe tools, ensuring quality and attention to detail in every project.</p><div class="grid three"><article class="card"><h3>ACCIONA DEA-LIM JOINT VENTURE</h3><p class="accent">Assistant Surveyor | August 2020 – February 2022</p><p>Assisted in railway surveys, focusing on leveling precast concrete and collecting accurate site measurements.</p></article>
